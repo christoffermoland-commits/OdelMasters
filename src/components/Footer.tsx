@@ -9,7 +9,16 @@ export default function Footer() {
           Arendal og Omegn Golfklubb
         </p>
         <p className="text-xs mt-4 text-masters-white/60">
-          &copy; {new Date().getFullYear()} Moland Digital. Alle rettigheter reservert.
+          Laget av{" "}
+          <a
+            href="https://molanddigital.no"
+            target="_blank"
+            rel="noopener"
+            className="underline underline-offset-2 hover:text-masters-gold transition-colors"
+          >
+            Moland Digital
+          </a>
+          {" "}&middot; &copy; {new Date().getFullYear()}
         </p>
       </div>
     </footer>
